@@ -45,18 +45,18 @@ cmake --build build
 ## Структура
 
 ```
-main.cpp               запуск сервера, HTTP-адреса
-include/               объявления (.h), без логики
-  bus_routes.h         маршрут, остановка, точка и функции для них
-  overpass_client.h    запрос к Overpass API
-  lang.h               все тексты для консоли
-src/                   реализация
-  bus_routes.cpp       загрузка из OSM, склейка пути, кэш
-  overpass_client.cpp  HTTP-запрос через curl
-  route_check.cpp      проверка маршрута
-data/                  кэш маршрутов, создаётся сам
-app/                   клиент (карта, Android)
-docs/                  документация
+┌── main.cpp                 запуск сервера, HTTP-адреса
+├── include/
+|   ├── bus_routes.h         маршрут, остановка, точка и функции для них
+|   ├── overpass_client.h    запрос к Overpass API
+|   └── lang.h               все тексты для консоли
+├── src/
+|   ├── bus_routes.cpp       загрузка из OSM, склейка пути, кэш
+|   ├── overpass_client.cpp  HTTP-запрос через curl
+|   └── route_check.cpp      проверка маршрута
+├── data/                    кэш маршрутов, создаётся сам
+├── app/                     клиент (браузер, Android)
+└── docs/                    документация
 ```
 
 ## Документация
