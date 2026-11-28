@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.28)
-project(NoName)
+project(BusNavigator)
 
 set(CMAKE_CXX_STANDARD 20)
 set(BUILD_SHARED_LIBS OFF)
@@ -17,7 +17,7 @@ FetchContent_MakeAvailable(asio)
 set(ASIO_INCLUDE_DIR ${asio_SOURCE_DIR}/include)
 FetchContent_MakeAvailable(crow json curl)
 
-add_executable(noname main.cpp src/bus_routes.cpp src/overpass_client.cpp src/route_check.cpp)
-target_include_directories(noname PRIVATE include)
-target_link_libraries(noname PRIVATE Crow::Crow nlohmann_json::nlohmann_json CURL::libcurl mswsock)
-target_link_options(noname PRIVATE -static)
+add_executable(nav main.cpp src/bus_routes.cpp src/overpass_client.cpp src/route_check.cpp)
+target_include_directories(nav PRIVATE include)
+target_link_libraries(nav PRIVATE Crow::Crow nlohmann_json::nlohmann_json CURL::libcurl mswsock)
+target_link_options(nav PRIVATE -static)
